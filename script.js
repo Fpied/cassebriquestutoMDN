@@ -4,8 +4,8 @@ const ctx = canvas.getContext("2d");
 let x = canvas.width / 2;
 let y = canvas.height -30;
 
-let dx = 2;
-let dy = -2;
+let dx = 1;
+let dy = -1;
 
 // touche de clavier
 let rightPressed = false;
@@ -172,8 +172,8 @@ function draw(){
             } else {
                 x = canvas.width/2;
                 y = canvas.height-30;
-                dx = 2;
-                dy = -2;
+                dx = 1;
+                dy = -1;
                 paddleX = (canvas.width-paddleWidth)/2;
             }
         }
